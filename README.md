@@ -1,5 +1,7 @@
 # ZOLana
 
+> Research chronology and publication limits: [RESEARCH-HISTORY.md](RESEARCH-HISTORY.md). Historical evidence is distinct from a deployed or audited bridge.
+
 **Privacy-first, agentic Solana platform for autonomous DeFi, shielded wallets, and offline cold storage**
 
 ZOLana is the combined system: Dark Protocol, Dark Wallet, DarkSwap, paper-wallet tooling, and the broader Zcash-inspired privacy stack, all organized around Clawd agents that can monitor, route, and operate the chain with policy-driven autonomy.
